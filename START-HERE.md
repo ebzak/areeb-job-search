@@ -17,7 +17,7 @@ Fetch ONE file that matches the question. Do not fetch everything.
 | Everything | `jobs/jobs-all.md` | ~12870 |
 | The interactive engine | `areeb-job-search-engine-live.html` | open in a browser |
 
-Direct URLs (prefix each with https://raw.githubusercontent.com/ebzak/areeb-job-application-pack/main/):
+Direct URLs (prefix each with https://raw.githubusercontent.com/ebzak/areeb-job-search/main/):
 
 - jobs/jobs-new-fresh.md
 - jobs/jobs-top.md

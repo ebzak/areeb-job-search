@@ -4,7 +4,7 @@ Live Manchester and UK finance roles, refreshed daily at 07:00 Riyadh.
 
 **Give Claude this one link and it will know what to do:**
 
-- https://raw.githubusercontent.com/ebzak/areeb-job-application-pack/main/START-HERE.md
+- https://raw.githubusercontent.com/ebzak/areeb-job-search/main/START-HERE.md
 
 ## Contents
 - `START-HERE.md` - the routing table: which file to fetch for which question, with token costs
