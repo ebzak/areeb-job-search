@@ -2,7 +2,7 @@
 
 One link to give Claude. It is a job search engine, nothing else.
 
-Generated 2026-12-10T07:02:25+03:00 (Riyadh). **286 live roles**, **82 verified posted in the last 14 days**, **168 new since the previous refresh** (10 December 2026, 07:02).
+Generated 2026-12-11T07:02:15+03:00 (Riyadh). **282 live roles**, **81 verified posted in the last 14 days**, **89 new since the previous refresh** (11 December 2026, 07:02).
 
 ## How to use this in the fewest tokens
 
@@ -10,11 +10,11 @@ Fetch ONE file that matches the question. Do not fetch everything.
 
 | If you want | Fetch | Approx tokens |
 |---|---|---|
-| New roles posted in the last 14 days | `jobs/jobs-new-fresh.md` | ~1575 |
-| The best matches (score 60+) | `jobs/jobs-top.md` | ~3285 |
-| Everything posted in the last 14 days | `jobs/jobs-fresh.md` | ~3690 |
-| One role family only | `jobs/by-family/<family>.md` | ~180 to 5850 |
-| Everything | `jobs/jobs-all.md` | ~12870 |
+| New roles posted in the last 14 days | `jobs/jobs-new-fresh.md` | ~945 |
+| The best matches (score 60+) | `jobs/jobs-top.md` | ~3060 |
+| Everything posted in the last 14 days | `jobs/jobs-fresh.md` | ~3645 |
+| One role family only | `jobs/by-family/<family>.md` | ~225 to 5850 |
+| Everything | `jobs/jobs-all.md` | ~12690 |
 | The interactive engine | `areeb-job-search-engine-live.html` | open in a browser |
 
 Direct URLs (prefix each with https://raw.githubusercontent.com/ebzak/areeb-job-search/main/):
@@ -28,14 +28,14 @@ Direct URLs (prefix each with https://raw.githubusercontent.com/ebzak/areeb-job-
 
 | Family | File | Roles |
 |---|---|---|
-| Finance and accounts assistant | `jobs/by-family/finance-assistant.md` | 44 |
+| Finance and accounts assistant | `jobs/by-family/finance-assistant.md` | 42 |
 | Accounts payable and purchase ledger | `jobs/by-family/accounts-payable.md` | 30 |
 | Billing and cash office | `jobs/by-family/billing.md` | 13 |
 | Credit control | `jobs/by-family/credit-control.md` | 10 |
-| Payroll and people operations | `jobs/by-family/payroll.md` | 14 |
-| Reporting and financial analysis | `jobs/by-family/reporting.md` | 14 |
+| Payroll and people operations | `jobs/by-family/payroll.md` | 12 |
+| Reporting and financial analysis | `jobs/by-family/reporting.md` | 15 |
 | Bookkeeping | `jobs/by-family/bookkeeping.md` | 9 |
-| Audit and assurance | `jobs/by-family/audit.md` | 18 |
+| Audit and assurance | `jobs/by-family/audit.md` | 16 |
 | Other finance roles | `jobs/by-family/other.md` | 130 |
 
 ## How the matching works
